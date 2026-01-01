@@ -1,0 +1,84 @@
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main card */
+.card {
+    background-color: #ffffff;
+    padding: 40px;
+    width: 450px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Titles */
+h1 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #cbd5f5;
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Logout button */
+.logout-btn {
+    background-color: #dc2626;
+}
+
+.logout-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Error message */
+.error {
+    color: #dc2626;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #2563eb;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
